@@ -1,0 +1,11 @@
+pandas
+datasets
+huggingface_hub
+pyarrow
+fsspec
+scikit-learn
+tensorflow
+matplotlib
+seaborn
+wordcloud
+notebook

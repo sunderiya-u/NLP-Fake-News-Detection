@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.env.*
+.ipynb_checkpoints/
+data/
+models/
+*.pkl
+*.joblib
+*.h5
+*.keras
+.DS_Store
+Thumbs.db
